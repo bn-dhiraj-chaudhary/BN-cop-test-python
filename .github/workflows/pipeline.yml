@@ -2,7 +2,7 @@ name: COP / Polaris Scan Pipeline (Python)
 
 on:
   push:
-    branches: [main]
+    branches: [bn-cop-test-python-main]
   workflow_dispatch:
     inputs:
       target:
