@@ -2,7 +2,7 @@ name: COP / Polaris Scan Pipeline (Python)
 
 on:
   push:
-    branches: [bn-cop-test-python-main]
+    branches: [main]
   workflow_dispatch:
     inputs:
       target:
@@ -61,7 +61,7 @@ jobs:
           polaris_server_url: ${{ vars.POLARIS_SERVER_URL }}
           polaris_access_token: ${{ secrets.POLARIS_ACCESS_TOKEN }}
           polaris_assessment_types: "SAST,SCA"
-          polaris_application_name: "BN-cop-test-python"
-          polaris_project_name: "BN-cop-test-python"
+          polaris_application_name: "BN-cop-test-python-app"
+          polaris_project_name: "bn-dhiraj-chaudhary/BN-cop-test-python"
       - name: Stage COP.yml as .polaris.yml
         run: cp COP.yml .polaris.yml
