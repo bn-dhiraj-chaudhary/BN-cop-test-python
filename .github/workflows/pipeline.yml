@@ -63,6 +63,5 @@ jobs:
           polaris_assessment_types: "SAST,SCA"
           polaris_application_name: "BN-cop-test-python1"
           polaris_project_name: "BN-cop-test-python"
-          polaris_branch_name: "bn-cop-test-python-main"
       - name: Stage COP.yml as .polaris.yml
         run: cp COP.yml .polaris.yml
